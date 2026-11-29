@@ -1,0 +1,16 @@
+name: Build custom RustDesk Windows and Android clients
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    uses: ./.github/workflows/flutter-build.yml
+    with:
+      upload-artifact: true
+      upload-tag: "custom-client"
+      build-custom-windows-android: true
+      publish-release: false
