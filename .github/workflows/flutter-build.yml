@@ -2106,7 +2106,7 @@ jobs:
             flatpak/rustdesk-${{ env.VERSION }}-${{ matrix.job.arch }}${{ matrix.job.suffix }}.flatpak
 
   build-rustdesk-web:
-    if: ${{ (False) && inputs.build-custom-windows-android != true }}
+    if: ${{ (false) && inputs.build-custom-windows-android != true }}
     name: build-rustdesk-web
     runs-on: ubuntu-22.04
     permissions:
