@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -16,4 +16,4 @@ jobs:
       upload-artifact: true
       upload-tag: "custom-client"
       build-custom-windows-android: true
-      publish-release: false
+      publish-release: true
