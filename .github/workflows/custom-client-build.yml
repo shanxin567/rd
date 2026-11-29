@@ -1,6 +1,9 @@
 name: Build custom RustDesk Windows and Android clients
 
 on:
+  push:
+    branches:
+      - codex/rustdesk-custom-server-no-updates
   workflow_dispatch:
 
 permissions:
